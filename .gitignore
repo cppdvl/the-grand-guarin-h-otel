@@ -1,0 +1,20 @@
+# Build artifacts
+trace-generator
+*.o
+*.a
+
+# Docker volumes
+tempo-data/
+prometheus-data/
+grafana-data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
